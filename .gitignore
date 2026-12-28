@@ -1,0 +1,22 @@
+# Ignore generated reports, checkpoints, and temporary collector work folders
+*.xlsx
+*.csv
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+_wasabi_work_*/
+*.log
+
+# Ignore local credentials and environment files
+.env
+*.pem
+credentials
+credentials.*
+aws_credentials*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
